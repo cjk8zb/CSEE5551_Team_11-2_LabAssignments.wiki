@@ -7,10 +7,20 @@
 ### 1. Objective
 Create a Web Application using bootstrap framework and angularjs with the following features:
 * OAuth Login and Registration using HTML5 local storage to store user details
-INSERT LINKS AND DESCRIPTION HERE ONCE YOU GET IT
+We used local storage to save the the Google login details of the user
+ [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/LoginPage.PNG]]
+This was a requirement for the assignment, below you will find the associated .js code
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/LocalStorage.PNG]]
 ***
 ### 2. Home Page
-INSERT LINKS AND DESCRIPTION HERE ONE YOU GET IT
+The home page is where the Mashup Application lies. It will accept spoken language through the local microphone
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/HomePage.PNG]]
+This is done through a listening function connected to the Watson API, translating speech to text
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Listening.PNG]]
+Which is then translated to a requested language through the translate function
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Translate.PNG]]
+Finally the translated text is transformed to speech through the Watson API
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Speak.PNG]]
 ***
 ### 3. About & Contacts Page
 We created an About page and Contact page for application, with the About page containing a brief description of the application and the Contact page containing a our contact information as well as a logo with a link to the github repository. 
