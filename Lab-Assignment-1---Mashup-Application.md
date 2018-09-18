@@ -14,9 +14,9 @@ INSERT LINKS AND DESCRIPTION HERE ONE YOU GET IT
 ***
 ### 3. About & Contacts Page
 We created an About page and Contact page for application, with the About page containing a brief description of the application and the Contact page containing a our contact information as well as a logo with a link to the github repository. 
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/images/AboutPage.PNG]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/AboutPage.PNG]]
 You can reach the Contact and About page from the navigation bar at the top of the application.
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/images/ContactsPage.PNG]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/ContactsPage.PNG]]
 ***
 ### 4. User Interface
 We took advantage of CSS3 to improve the aesthetics of the webpage and UI interface.
@@ -24,7 +24,7 @@ We took advantage of CSS3 to improve the aesthetics of the webpage and UI interf
 ***
 ### 5. Quality Check
 We used the JSLint tool as a quality control tool for the js.
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/images/JSLint.PNG]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/JSLint.PNG]]
 ***
 ### 6. Creatly Tool
 We used the Creatly tool +to create a class diagram for a school library system
