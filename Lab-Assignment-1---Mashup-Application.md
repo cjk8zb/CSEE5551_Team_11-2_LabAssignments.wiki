@@ -38,6 +38,7 @@ We used the Creatly tool +to create a class diagram for a school library system
 * JSLint tool to improve GUI and JS
 * Creatly Diagram
 * Wiki page
+
 **Cameron Knight**
 * Login and Home Page
 * OAuth / Local Storage 
