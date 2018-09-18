@@ -37,7 +37,8 @@ We used the JSLint tool as a quality control tool for the js.
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/JSLint.PNG]]
 ***
 ### 6. Creatly Tool and ZenHub
-We used the Creatly tool to create a class diagram for a school library system. ZenHub issues can be found on the ZenHub tab in GitHub.
+We used the Creatly tool to create a class diagram for a school library system. It is a modified version of the template found in Creately. ZenHub issues can be found on the ZenHub tab in GitHub.
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Creately.PNG]]
 ***
 ### References
 * https://www.ibm.com/watson/
