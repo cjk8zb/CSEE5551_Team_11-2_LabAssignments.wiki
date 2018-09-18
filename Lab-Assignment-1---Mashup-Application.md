@@ -8,7 +8,7 @@
 Create a Web Application using bootstrap framework and angularjs with the following features:
 * OAuth Login and Registration using HTML5 local storage to store user details
 We used local storage to save the the Google login details of the user
- [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/LoginPage.PNG]]
+ [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/GoogleLogIn.PNG]]
 This was a requirement for the assignment, below you will find the associated .js code
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/LocalStorage.PNG]]
 ***
