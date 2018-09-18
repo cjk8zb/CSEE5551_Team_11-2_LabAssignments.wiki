@@ -37,7 +37,7 @@ We used the JSLint tool as a quality control tool for the js.
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/JSLint.PNG]]
 ***
 ### 6. Creatly Tool
-We used the Creatly tool +to create a class diagram for a school library system
+We used the Creatly tool to create a class diagram for a school library system
 ***
 ### References
 * https://www.ibm.com/watson/
