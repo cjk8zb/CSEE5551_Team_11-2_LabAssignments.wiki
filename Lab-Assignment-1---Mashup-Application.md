@@ -21,6 +21,8 @@ Which is then translated to a requested language through the translate function
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Translate.PNG]]
 Finally the translated text is transformed to speech through the Watson API
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Speak.PNG]]
+To get the speech to text to work we needed to create functions to open the socket and create a stream
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab1/app/images/Stream.PNG]]
 ***
 ### 3. About & Contacts Page
 We created an About page and Contact page for application, with the About page containing a brief description of the application and the Contact page containing a our contact information as well as a logo with a link to the github repository. 
