@@ -9,16 +9,16 @@ Create an android application with Login/Sign up using realtime storage and mach
 ***
 ### 2. Login and Registration
 Login and registration for the main application was done using Firebase. We created twp functions to handle the Login and Register actions which are saved within Firebase.
- [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/RegisterPage.PNG]]
- [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/LoginPage.PNG]]
+ [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/RegisterCode.png]]
+ [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/LoginCode.png]]
 ***
 ### 3. Home Activity
-For the Machine learning API we used Kairos Emotion analysis tool, which allowed us to take a picture using thie android device with the following code,
- [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/CaptureCode.PNG]]
+For the Machine learning API we used Kairos Emotion analysis tool, which allowed us to take a picture using the android device with the following code,
+ [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CaptureCode.png]]
 Then upload and save it within Firebase
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/UploadCode.PNG]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/UploadCode.PNG]]
 Then send it to the API to retrieve the Face Recognition analysis
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/AnalyzeCode.PNG]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/AnalyzeCode.PNG]]
 This application was built using Android Studio
 ***
 ## Part 2
