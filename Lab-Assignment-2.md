@@ -28,7 +28,7 @@ We built the main page using a mash up of the following Services:
 - Clarifai: Food Image Recognition Model
 - Edamam: Food Database API
 
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/MainPage.jpeg]]
+![MainPage](https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/MainPage.jpeg)
 
 ***
 ### 2. Testing
@@ -44,8 +44,9 @@ We used the following cordova plugin seen in our code which improved the functio
 
 - Cordova Camera Plugin: Used to access native camera.
 
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CameraPermission.png]]
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CameraImage.png]]
+
+![CameraPermission](https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CameraPermission.PNG)
+![CameraImage](https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CameraImage.PNG)
 
 ***
 **Tonderai Kambarami**
