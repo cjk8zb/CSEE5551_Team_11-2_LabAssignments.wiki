@@ -23,16 +23,30 @@ This application was built using Android Studio
 ***
 ## Part 2
 ### 1. Main Page
-We built the main page using a mash up of the following Services: ???????????
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/.PNG]]
+We built the main page using a mash up of the following Services: 
+
+- Clarifai: Food Image Recognition Model
+- Edamam: Food Database API
+
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/MainPage.jpeg]]
+
 ***
 ### 2. Testing
-Below you will find the unit test code we used to test our web application
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/.PNG]]
+Below you will find the unit test we used to test our web application:
+
+	1. Tap 'Take a Picture' and it should open the camera.
+	2. Tap 'Info' and see nutrition info.
+	3. Send image data to api.
+
 ***
 ### 3. Plugin
 We used the following cordova plugin seen in our code which improved the functionality of our Web application
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/app/images/.PNG]]
+
+- Cordova Camera Plugin: Used to access native camera.
+
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CameraPermission.png]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/CameraImage.png]]
+
 ***
 **Tonderai Kambarami**
 * Part 1
