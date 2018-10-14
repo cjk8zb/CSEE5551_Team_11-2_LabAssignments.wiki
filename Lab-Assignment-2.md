@@ -34,9 +34,15 @@ We built the main page using a mash up of the following Services:
 ### 2. Testing
 Below you will find the unit test we used to test our web application:
 
-	1. Tap 'Take a Picture' and it should open the camera.
-	2. Tap 'Info' and see nutrition info.
-	3. Send image data to api.
+1. Tap 'Take a Picture' and it should open the camera.
+2. Tap 'Info' and see nutrition info.
+3. Send image data to api.
+
+![CameraPermission](https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/Specs.png)
+
+![CameraPermission](https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/AllCoverage.png)
+
+![CameraPermission](https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab2/HomeCoverage.png)
 
 ***
 ### 3. Plugin
