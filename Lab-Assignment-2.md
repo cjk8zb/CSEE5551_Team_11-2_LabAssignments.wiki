@@ -4,6 +4,11 @@
 ## Tonderai Kambarami
 ## Class ID: 21
 ***
+
+[YouTube Video](https://youtu.be/2mKVHiKlm18)
+
+***
+
 ### 1. Objective
 Create an android application with Login/Sign up using realtime storage and machine learning API embedded.
 ***
