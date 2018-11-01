@@ -14,12 +14,12 @@ Create a client server application (a Chatroom), with a MongoDB component using 
 ***
 ### 2. Database
 The Database was built using MLAB and mongoDB.
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/lab3/MLab.png]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/MLab.PNG]]
 Using express we created custom REST operations as well as a socket connection to the UI to allow for the client to complete custom operations on the server.
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/lab3/ExpressSetup.png]]
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/lab3/ExpressServer.png]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/ExpressSetup.PNG]]
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/ExpressServer.PNG]]
 The custom Database operations allow for you to create/delete/edit users, create/delete/edit new topics on the message boards, and create/delete/edit messages.
-[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/lab3/CustomRestOperations.png]] 
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/CustomRestOperations.PNG]] 
 ***
 ### 3. Home Page
 The homepage is 
