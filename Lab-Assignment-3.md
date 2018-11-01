@@ -5,7 +5,7 @@
 ## Class ID: 21
 ***
 
-[YouTube Video]()
+[YouTube Video](https://youtu.be/Jd5lySq07Ho)
 
 ***
 
