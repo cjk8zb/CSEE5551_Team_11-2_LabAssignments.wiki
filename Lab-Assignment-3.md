@@ -23,7 +23,7 @@ The custom Database operations allow for you to create/delete/edit users, create
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/CustomRestOperations.PNG]] 
 ***
 ### 3. Home Page/UI/UX
-The homepage and client side was built with Angular CLI and Bootstrap. The UI is clean and simple to use. The Welcome page allows us to create and join the session with a certain username.
+The homepage and client side was built with Angular CLI and Bootstrap. The UI is clean and simple to use. The Welcome page allows us to create and join the session with a certain username. The client side was built using typescript.
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/UIWelcome.PNG]]
 Once our user name is decided we are taking to the home page.
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/UIHome.PNG]]
