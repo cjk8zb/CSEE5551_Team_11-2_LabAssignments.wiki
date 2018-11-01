@@ -29,7 +29,9 @@ Once our user name is decided we are taking to the home page.
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/UIHome.PNG]]
 From here we can create a new chat topic, join and view already created chat topics and write messages to those chat boards. The client talks to the server through the open socket from the express server. The component on the client side allows up to send custom REST calls the the database to read, write and alter data. All data is stored in JSON format.
 [[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/ClientSocket.PNG]]
-The application was then deployed to public cloud Heroku.
+[[https://github.com/cjk8zb/CSEE5551_Team_11-2_LabAssignments/blob/master/Lab3/ClientRest.PNG]]
+The application was then deployed to public cloud Heroku. Link can be found here:
+http://cs5551team11lab3.herokuapp.com/join
 
 ***
 ### 4. Notable Node Modules
